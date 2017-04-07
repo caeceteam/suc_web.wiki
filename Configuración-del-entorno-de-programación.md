@@ -32,7 +32,7 @@
 
 ## Instalar Eclipse PHP PDT
 
-1. Descargar el Eclipse para PHP Development Tools (PDT) (Versión Mars.2 Release (X.X.X)) de http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/2/eclipse-php-mars-2-win32-x86_64.zip.
+1. Descargar el Eclipse para PHP Development Tools (PDT) (Versión Mars.2 Release (4.5.2)) de http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/2/eclipse-php-mars-2-win32-x86_64.zip.
 2. Descomprimir en el directorio deseado, usualmente C:\eclipse .
 3. Setear el default workspace en C:\Bitnami\wampstack-5.6.19-0\apache2\htdocs y tildar la opción para que no vuelva a preguntar.
 
