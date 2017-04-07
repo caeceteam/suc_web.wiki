@@ -1,1 +1,1 @@
-Welcome to the suc_web wiki!
+**Cómo configurar el entorno de programación ->** https://github.com/caeceteam/suc_web/wiki/Configuraci%C3%B3n-del-entorno-de-programaci%C3%B3n
