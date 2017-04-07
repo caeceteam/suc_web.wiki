@@ -2,7 +2,7 @@
 
 ## Instalar WAMP Stack
 
-1. Descargar WAMP Stack WAMP 5.6.30-2 desde https://bitnami.com/stack/wamp/installer.
+1. Descargar WAMP Stack WAMP 5.6.30-2 para 64 bits desde https://bitnami.com/stack/wamp/installer.
 2. Instalar sólo el framework CodeIgniter.
 3. Setear como contraseña del root de mysql: 123456.
 4. Elegir como puerto del apache el 8080.
@@ -27,7 +27,7 @@
 
 ## Instalar la Java Virtual Machine
 
-1. Descargar la JVM (Versión 8) de https://www.java.com/es/download/ y seguir el proceso de instalación.
+1. Descargar la JVM (Versión 8 para 64 bits) de https://www.java.com/es/download/ y seguir el proceso de instalación.
 2. El instalador puede advertir si queremos desinstalar las versiones viejas existentes, aceptar y continuar.
 
 ## Instalar Eclipse PHP PDT
